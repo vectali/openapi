@@ -24,7 +24,7 @@ Responses: 200, 400, 401, 402, 403, 409, 413, 415, 422, 429, 500, 502, 503.
 
 `GET /api/v1/billing`
 
-Read monthly API allowance (apiStarter.remaining), granted API credits (apiCredits.available), and subscription state. Total available conversions is their sum; granted credits work without a subscription. No purchases or changes. Account request limits depend on the active API plan and are shared with legacy routes and MCP; see x-vectali-plan-limits.
+Read monthly API allowance (apiStarter.remaining), free lifetime API trial conversions (freeApiConversions.remaining), and total non-subscription API credits (apiCredits.available, which combines free trial conversions and apiCredits.granted). Total available conversions is apiStarter.remaining + apiCredits.available; free trials and granted credits work without a subscription. No purchases or changes. Account request limits depend on the active API plan and are shared with legacy routes and MCP; see x-vectali-plan-limits.
 
 Responses: 200, 401, 403, 429, 500, 503.
 
