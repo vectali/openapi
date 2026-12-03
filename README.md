@@ -57,4 +57,4 @@ Authorization: Bearer YOUR_VECTALI_API_KEY
 
 ---
 
-Apache-2.0 · Published via [vectali/api-tooling](https://github.com/vectali/api-tooling) (`v0.4.0`).
+Apache-2.0 · Published via [vectali/api-tooling](https://github.com/vectali/api-tooling) (`v0.4.1`).
